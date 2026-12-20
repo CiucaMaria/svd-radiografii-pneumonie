@@ -1,0 +1,8 @@
+# Setul de date se descarcă automat la prima rulare; nu se urcă pe GitHub
+date/
+
+# Fișiere temporare create de Python, Jupyter și sistemul de operare
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
